@@ -11,13 +11,13 @@ Posts to the centexgis.com site are written in [markdown](https://daringfireball
 4. To add a new post, open your [text editor](https://atom.io/) of choice. Save your new text file in the format `yyyymm-dd-name-of-post-like-this.md` where `yyyy` is the current four-digit year, `mm` is the two-digit month, and `dd` is the two digit day, followed by a name to describe the post, and then the `.md` or `.markdown` file extension.
 
 5. At the top of your new post, make sure to include the proper header info (this is called [front matter](https://jekyllrb.com/docs/frontmatter/)) necessary for the post to be recognized by the Jekyll site. Include the following:
-![front matter](assets/img/front-matter.jpg)
+![front matter](https://github.com/centexgis/centexgis.github.io/blob/master/assets/img/front-matter.jpg)
 
 6. Below the required header, you can begin your post content formatted in markdown. If you do
 not require any special formatting, hyperlinks, images, etc, you can always just type plain text. For markdown syntax reference, please refer to [daringfireball.net](https://daringfireball.net/projects/markdown/) or [github guides](https://guides.github.com/features/mastering-markdown/) or any other
 markdown reference you may find useful.
  Here is an example of a plain text job posting (no links, images, etc).
-![markdown example](assets/img/md_example.jpg)
+![markdown example](https://github.com/centexgis/centexgis.github.io/blob/master/assets/img/md_example.jpg)
 
  ***Note:*** If you would like to insert an image to your post, navigate to `/assets/img/blog/` and drag and drop your new image into this directory. Reference the image in your markdown post like:
 
@@ -26,7 +26,7 @@ markdown reference you may find useful.
 7. Once your local markdown file is complete, open your browser to the `centexgis.github.io` repo location you would like it to be posted to (ie. *centexgis.github.io/_posts/jobs/*).
 
 8. Drag your .md or .markdown file from your machine (desktop) to the GitHub location in your browser.
-![drag drop md](assets/img/drag_md.jpg)
+![drag drop md](https://github.com/centexgis/centexgis.github.io/blob/master/assets/img/drag_md.jpg)
 
 9. Once you drop the file in the browser, the `commit` options will appear. You can choose to type a commit changes note for this commit, or you can proceed with the default ‘Add files via upload’ text. You also have an option for an extended description.
 
@@ -34,7 +34,7 @@ markdown reference you may find useful.
  - *if you do not see the changes, keep refreshing the web page and you should see it eventually*
  
 ### ***Update:***
-I didn't think about this until after I wrote this readme, but at step 4 instead of using your local text editor, you can create a new .md file within Github itself. Stick to the same naming convention stated above and create a new file within the `_posts/events` or `jobs` folder.
+I didn't think about this until after I wrote this readme, but at step 4 instead of using your local text editor, you can create a new .md file within Github itself. Stick to the same naming convention stated above and create a new file within the `_posts/events` or `jobs` directory.
 
 
 ---------------------
