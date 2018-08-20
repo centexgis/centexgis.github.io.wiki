@@ -26,4 +26,4 @@
 
 ![add label](https://github.com/centexgis/centexgis.github.io/blob/master/assets/img/github_labels.png)
 
-9. Click 'Submit new issue'
+9. Click 'Submit new issue' and you are done. The person or persons who you assign to create the website content will be notified. Feel free to comment on the issue thread/forum or edit your submission/request if you feel you need to add or change something.
