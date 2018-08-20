@@ -25,3 +25,5 @@
 8. #### Tag a label to the new issue by selecting labels from the right side and choosing 'news', 'job', 'event', and/or 'new content'. *There are additional labels that can be added if needed.
 
 ![add label](https://github.com/centexgis/centexgis.github.io/blob/master/assets/img/github_labels.png)
+
+9. Click 'Submit new issue'
